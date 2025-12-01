@@ -1,0 +1,59 @@
+body {
+    margin: 0px auto;
+    padding: 10%;
+    font-family: monospace;
+}
+
+.gato__titulo {
+    text-align: center;
+    color: rgb(39, 11, 163);
+}
+
+.gato__tablero {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0;
+    width: 200px;
+    height: 200px;
+    background-color: #af8cf0;
+    padding: 20px;
+    border-radius: 12px;
+    margin: 0 auto;
+}
+
+
+.gato__cuadro--1,
+.gato__cuadro--2,
+.gato__cuadro--4,
+.gato__cuadro--5,
+.gato__cuadro--7,
+.gato__cuadro--8 {
+    padding: 0;
+    border-right: #830188 5px solid;
+}
+
+.gato__cuadro--4,
+.gato__cuadro--5,
+.gato__cuadro--6 {
+    border-top: 5px solid #830188;
+    border-bottom: 5px solid #830188;
+}
+
+.gato__boton {
+    margin: 0 auto;
+    width: 45px;
+    height: 45px;
+    background-color: #af8cf0;
+    border: none;
+}
+
+.btn.btn-primary.gato__boton:hover {
+    background-color: #af8cf0;
+    cursor: pointer;
+    box-shadow: 0 10px 10px #2e0630;
+    
+}
+
+.gato__instrucciones-text {
+    text-align: justify;
+}
